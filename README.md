@@ -1,2 +1,2 @@
-# Melon-Tag-V2
-Melon Tag V2 Download
+# Melon Tag V2!
+This is where you can either download it yourself, or download the updater!
